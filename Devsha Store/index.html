@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Honey Store | هاند ميد ومكرميات</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo brand-honey">
+        <span class="honey-jar-wrap" aria-hidden="true">
+          <svg viewBox="0 0 64 64" class="honey-jar-svg">
+            <rect x="17" y="6" width="30" height="8" rx="3" fill="#b87b2d" />
+            <rect x="19" y="14" width="26" height="4" rx="2" fill="#d49a42" />
+            <rect x="13" y="18" width="38" height="40" rx="12" fill="#fffaf0" stroke="#8c5e3c" stroke-width="2.5" />
+            <path d="M15 32 Q24 29 32 33 T49 31 L49 47 Q49 55 41 55 L23 55 Q15 55 15 47 Z" fill="#f2b830" />
+            <path d="M22 54 Q22 63 25 63 Q28 63 28 54 Z" fill="#eab026" />
+            <path d="M33 54 Q33 64 36.5 64 Q40 64 40 54 Z" fill="#f5c242" />
+            <path d="M20 23 L20 44" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" opacity="0.85" />
+          </svg>
+        </span>
+        <span class="honey-wordmark">Honey <span>Store</span></span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#products">المنتجات</a>
+        <a href="#custom">طلب مخصص</a>
+        <a href="#contact">تواصلي معنا</a>
+      </nav>
+
+      <button class="cart-btn" id="openCartBtn">
+        السلة (<span id="cartCount">0</span>)
+      </button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-content">
+      <span class="badge">صُنع بحب وتفاصيل يدوية مميزة</span>
+      <h1>لمسة دافية لكل مناسبة حلوة في حياتك</h1>
+      <p>
+        في <strong>Honey Store</strong> بننفذ مناديل كتب الكتاب، صواني الخطوبة،
+        بصمة كتب الكتاب، وأرقى قطع المكرمية بتفاصيل خاصة على ذوقك.
+      </p>
+      <div class="hero-actions">
+        <a href="#products" class="btn btn-primary">تصفحي المنتجات</a>
+        <a href="#custom" class="btn btn-outline">اطلبي تصميمك الخاص</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="products-section" id="products">
+    <div class="container">
+      <h2 class="section-title">تشكيلة Honey Store</h2>
+
+      <div class="filters">
+        <button class="filter-btn active" data-category="all">الكل</button>
+        <button class="filter-btn" data-category="handkerchiefs">مناديل كتب كتاب</button>
+        <button class="filter-btn" data-category="trays">صواني خطوبة</button>
+        <button class="filter-btn" data-category="macrame">مكرميات</button>
+        <button class="filter-btn" data-category="fingerprint">بصمة كتب الكتاب</button>
+      </div>
+
+      <div class="products-grid" id="productsGrid"></div>
+    </div>
+  </section>
+
+  <section class="custom-section" id="custom">
+    <div class="container">
+      <div class="custom-box">
+        <h2 class="section-title">اطلبي تصميمك الخاص (Custom Order)</h2>
+        <p class="custom-subtitle">
+          عندك فكرة معينة لمنديل كتب كتاب، صينية خطوبة، بصمة، أو قطعة مكرمية بمقاس وألوان خاصة؟ ابعتي التفاصيل وهننفذها ليكِ مخصوص.
+        </p>
+
+        <form id="customOrderForm" class="custom-form">
+          <div class="form-row">
+            <input type="text" id="customName" class="form-input" placeholder="الاسم بالكامل *" required />
+            <select id="customCategory" class="form-input" required>
+              <option value="">اختاري القسم *</option>
+              <option value="منديل كتب كتاب">منديل كتب كتاب</option>
+              <option value="صينية خطوبة">صينية خطوبة</option>
+              <option value="مكرميات">مكرميات</option>
+              <option value="بصمة كتب الكتاب">بصمة كتب الكتاب</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <input type="text" id="customCouple" class="form-input" placeholder="الأسماء والتاريخ (لو تطريز أو حفر)" />
+            <input type="text" id="customColors" class="form-input" placeholder="الألوان أو المقاس المطلوب" />
+          </div>
+
+          <textarea id="customDetails" class="form-input" rows="4" placeholder="اكتبي تفاصيل التصميم أو أي ملاحظات إضافية..." required></textarea>
+
+          <button type="submit" class="btn btn-primary submit-custom-btn">
+            إرسال تفاصيل الطلب المخصص على واتساب
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer" id="contact">
+    <div class="container footer-content">
+      <div>
+        <h3 class="footer-logo">Honey <span>Store</span></h3>
+        <p>شغل هاند ميد ومكرميات ومناديل وصواني وبصمة كتب الكتاب بتفاصيل معمولة بحب.</p>
+      </div>
+      <div class="footer-links">
+        <h4>روابط سريعة</h4>
+        <a href="#products">المنتجات</a>
+        <a href="#custom">طلب مخصص</a>
+      </div>
+      <div>
+        <h4>التواصل والطلبات</h4>
+        <p>التنفيذ بالطلب والشحن لجميع المحافظات</p>
+        <button class="btn btn-outline footer-wa-btn" id="directWhatsappBtn">تواصلي مباشرة عبر واتساب</button>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Honey Store - جميع الحقوق محفوظة</p>
+    </div>
+  </footer>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3>سلة المشتريات</h3>
+      <button class="close-cart" id="closeCartBtn">✕</button>
+    </div>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>الإجمالي:</span>
+        <strong><span id="cartTotal">0</span> ج.م</strong>
+      </div>
+      <input type="text" id="customerName" class="cart-input" placeholder="الاسم بالكامل" />
+      <input type="text" id="customerNotes" class="cart-input" placeholder="تفاصيل إضافية (أسماء للتطريز / التاريخ)" />
+      <button class="btn btn-primary checkout-btn" id="checkoutBtn">
+        إتمام الطلب عبر واتساب
+      </button>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
